@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Explorer | Galaxies</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom,#0b0f2a,#0d1b3d,#132b4f);
+    color:white;
+}
+
+/* NAVBAR */
+header{
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:400;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#f4c542;
+}
+
+/* PAGE TITLE */
+.page-title{
+    text-align:center;
+    margin:30px 0;
+    font-size:32px;
+    font-weight:600;
+}
+
+/* GRID */
+.grid{
+    width:85%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.05);
+    border-radius:15px;
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.6;
+    color:#dcdcdc;
+}
+
+/* FEATURE SECTION */
+.feature{
+    width:85%;
+    margin:60px auto;
+}
+
+.feature h2{
+    margin-bottom:20px;
+}
+
+.feature-box{
+    display:flex;
+    gap:30px;
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:15px;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.feature-box img{
+    width:45%;
+    border-radius:10px;
+}
+
+.feature-text{
+    width:55%;
+}
+
+.feature-text h3{
+    margin-bottom:15px;
+}
+
+.feature-text p{
+    line-height:1.7;
+    color:#dcdcdc;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    font-size:13px;
+    background:rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+    .feature-box{
+        flex-direction:column;
+    }
+    .feature-box img,
+    .feature-text{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AURORA ASTRALIS</div>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="planets.html">Planets</a></li>
+            <li><a href="solar system.html">Solar System</a></li>
+            <li><a href="stars.html">Stars</a></li>
+            <li><a href="galaxies.html">Galaxies</a></li>
+            <li><a href="interstellar.html">Interstellar</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1 class="page-title">Galaxies & Cosmic Structures</h1>
+
+<section class="grid">
+
+<div class="card">
+<img src="images/milky way.gif" alt="The milky way">
+<div class="card-content">
+<h3>The Milky Way</h3>
+<p>
+The Milky Way is our home galaxy — a barred spiral galaxy containing over 100–400 billion stars. 
+It spans roughly 100,000 light-years across and houses our Solar System within the Orion Arm. 
+At its center lies Sagittarius A*, a supermassive black hole. The Milky Way is rich in nebulae, star clusters, and dark matter that shape its gravitational structure.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/andromeda.jfif" alt="andromeda galaxy">
+<div class="card-content">
+<h3>Our Neighbouring Galaxies</h3>
+<p>
+The closest large galaxy to the Milky Way is Andromeda (M31), located about 2.5 million light-years away. 
+Other nearby companions include the Triangulum Galaxy and several dwarf galaxies like the Large and Small Magellanic Clouds. 
+Andromeda and the Milky Way are expected to collide in about 4–5 billion years, forming a new merged galaxy.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/the local group.jfif" alt="the local group">
+<div class="card-content">
+<h3>The Local Group</h3>
+<p>
+The Local Group is a small galaxy cluster that includes over 50 galaxies bound together by gravity. 
+Its three largest members are the Milky Way, Andromeda, and Triangulum galaxies. 
+Stretching about 10 million light-years across, the Local Group represents our immediate cosmic neighborhood.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/the virgo cluster.avif" alt="the virgo cluster">
+<div class="card-content">
+<h3>The Virgo Cluster</h3>
+<p>
+The Virgo Cluster is a massive galaxy cluster containing more than 1,300 known galaxies and possibly up to 2,000. 
+Located about 54 million light-years away, it forms the core of our larger supercluster. 
+Its immense gravity influences the motion of galaxies within our Local Group.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/the laniakea.jfif" alt="the Laniakea">
+<div class="card-content">
+<h3>The Laniakea Supercluster</h3>
+<p>
+The Laniakea Supercluster is the enormous cosmic structure that contains the Milky Way, the Local Group, and the Virgo Cluster. 
+It spans over 500 million light-years and includes roughly 100,000 galaxies. 
+Galaxies within Laniakea flow gravitationally toward a region known as the Great Attractor.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/coma supercluster.png" alt="coma supercluster">
+<div class="card-content">
+<h3>Coma Cluster</h3>
+<p>
+The Coma Cluster is one of the richest known galaxy clusters, containing thousands of galaxies. 
+Located about 320 million light-years away, it is dominated by massive elliptical galaxies and vast amounts of dark matter. 
+It serves as a key laboratory for studying galaxy evolution and large-scale structure.
+</p>
+</div>
+</div>
+
+</section>
+
+
+<footer>
+© 2026 Galaxy Explorer | Exploring the Universe
+</footer>
+</body>
+</html>
+
+
